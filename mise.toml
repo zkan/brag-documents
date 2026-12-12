@@ -1,5 +1,5 @@
 [tools]
-uv = "0.9.0"
+uv = "0.13.14"
 
 [tasks.sync]
 run = "mise exec uv -- uv sync"
