@@ -2,7 +2,7 @@
 
 ## Project
 
-MkDocs Material site for personal brag documents. Content is markdown in `docs/`. No application code.
+MkDocs Material site for personal brag documents. Content is Markdown in `docs/`. No application code.
 
 ## Commands
 
@@ -15,12 +15,12 @@ mise run export     # freeze deps to requirements.txt (required before commit if
 ## Adding a new year
 
 1. Copy `TEMPLATE.md` → `docs/YYYY.md`
-2. Add entry to `nav` in `mkdocs.yml` (nav order = display order, newest first)
+2. Add an entry to `nav` in `mkdocs.yml` (nav order = display order, newest first)
 3. Run `mise run serve` to verify
 
 ## Gotchas
 
-- `requirements.txt` is deployed to GitHub Pages via CI (`pip install -r requirements.txt`). Always `mise run export` after changing `pyproject.toml`.
+- CI uses `requirements.txt` (`pip install -r requirements.txt`) to build and deploy the site to GitHub Pages. Always run `mise run export` after changing `pyproject.toml`.
 - CI deploys on push to `main` or `master` — no manual deploy step.
 - Nav in `mkdocs.yml` must list every year file or it won't appear on the site.
-- List bullet marker is `*`, not `-` (matches existing content style).
+- In `docs/`, use `*` for list bullets instead of `-` to match existing content.
